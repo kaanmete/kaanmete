@@ -57,8 +57,6 @@
 
 ---
 
-### 🎵 Ne Dinliyorum?
-Bazen **Kayra**'nın sert flowlarıyla kod yazıyorum, bazen **Kurban** veya **Çilekeş** ile kafa sallıyorum. Rock ve Rap ritmi, geliştirme sürecimin bir parçası! 🎸
 
 ### 📫 Bana Ulaş
 <p align="left">
